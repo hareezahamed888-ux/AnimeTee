@@ -1,2 +1,5 @@
-# AnimeTee
-Anime isn't just something you watch — it's something you live in. We drop premium tees, hoodies, and streetwear pulled straight from your favorite arcs, iconic villains, and legendary power-ups. No cheap knockoff prints, no fading after two washes — just bold graphics, soft fabric, and designs that hit different.
+# first-web-project.
+build an ecommerce using html and css
+ <br>this is first web project so yaa feel free to check and suggestion or comment are always open feel free to say.</br> 
+ <br>this repo is not for contribution .
+ 
